@@ -13,7 +13,7 @@ I am a **U.S. Navy Veteran** and former **Motion Picture Studio Dolly Grip** tra
 - **Design:** Final Draft, Graphic Design, TV Production (Abbott Elementary Alum)
 
 ### 📫 Connect with Me
-- **Portfolio:** [Link to your CyberLab repo]
+- **Portfolio:** (https://github.com/juangutierrez230-beep/CyberLab)
 - **Learning Platform:** 0x_ShadowRoot
 
 ---
